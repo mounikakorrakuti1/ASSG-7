@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.add-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.badge {
+  margin: 20px 0;
+  display: inline-block;
+  background: #38bdf8;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.filter-buttons {
+  margin-bottom: 20px;
+}
+
+.filter-buttons button {
+  margin-right: 10px;
+  background: #475569;
+  color: white;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: #334155;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: lightgray;
+}
+
+.actions button {
+  margin-left: 8px;
+}
+
+.done-btn {
+  background: green;
+  color: white;
+}
+
+.edit-btn {
+  background: orange;
+  color: white;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 25px;
+  color: #cbd5e1;
+}
